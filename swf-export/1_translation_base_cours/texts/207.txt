@@ -1,0 +1,5 @@
+Par convention, on l'appelle
+--- RECORDSEPARATOR ---
+       quand on l'exprime en rd / s et
+--- RECORDSEPARATOR ---
+ N quand on l'exprime en trs /min

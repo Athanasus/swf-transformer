@@ -1,0 +1,3 @@
+Le solide, si il se déplace, a une vitesse 
+--- RECORDSEPARATOR ---
+linéaire.

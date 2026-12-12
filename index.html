@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mouvement de rotation — Cours interactif HTML5</title>
+    <link rel="stylesheet" href="./src/styles/main.css" />
+    <link rel="stylesheet" href="./src/styles/slides.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="app-header">
+        <div class="header-meta">
+          <span class="course-tag">Cinématique</span>
+          <h1 id="course-title" class="course-title">Mouvement de rotation</h1>
+        </div>
+        <div id="slide-section" class="section-pill">Introduction</div>
+      </header>
+
+      <main class="stage-card" aria-live="polite">
+        <div id="stage-viewport" class="stage-viewport"></div>
+        <div id="stage-caption" class="stage-caption" hidden></div>
+      </main>
+
+      <footer id="nav-mount" class="app-footer"></footer>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

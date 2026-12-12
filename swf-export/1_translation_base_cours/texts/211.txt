@@ -1,0 +1,3 @@
+Ce solide tourne .... mais ne se déplace 
+--- RECORDSEPARATOR ---
+pas ! Sa vitesse de translation est nulle !

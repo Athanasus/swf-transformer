@@ -1,0 +1,11 @@
+On a la relation : V = 
+--- RECORDSEPARATOR ---
+w
+--- RECORDSEPARATOR ---
+. R
+--- RECORDSEPARATOR ---
+avec  
+--- RECORDSEPARATOR ---
+w 
+--- RECORDSEPARATOR ---
+en rd / s

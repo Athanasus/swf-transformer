@@ -1,0 +1,5 @@
+On peut repérer sa position par 
+--- RECORDSEPARATOR ---
+l'angle 
+--- RECORDSEPARATOR ---
+q

@@ -1,0 +1,3 @@
+En divisant cette position par le temps, 
+--- RECORDSEPARATOR ---
+on obtient 

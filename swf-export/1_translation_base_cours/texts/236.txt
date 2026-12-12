@@ -1,0 +1,9 @@
+Vitesse  linéaire d'un 
+--- RECORDSEPARATOR ---
+point
+--- RECORDSEPARATOR ---
+(vitesse angulaire 
+--- RECORDSEPARATOR ---
+w
+--- RECORDSEPARATOR ---
+=0)

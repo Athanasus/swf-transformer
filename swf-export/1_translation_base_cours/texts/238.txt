@@ -1,0 +1,13 @@
+Ne pas confondre :
+--- RECORDSEPARATOR ---
+V d'un point = V d'un solide
+--- RECORDSEPARATOR ---
+V
+--- RECORDSEPARATOR ---
+A
+--- RECORDSEPARATOR ---
+1/2
+--- RECORDSEPARATOR ---
+ = V
+--- RECORDSEPARATOR ---
+1/2

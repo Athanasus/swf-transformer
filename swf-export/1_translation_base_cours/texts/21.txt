@@ -1,0 +1,3 @@
+Prenons un solide quelconque, et mettons 
+--- RECORDSEPARATOR ---
+le en rotation.

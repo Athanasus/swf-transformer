@@ -1,0 +1,3 @@
+Le solide, si il tourne, a une vitesse 
+--- RECORDSEPARATOR ---
+angulaire.

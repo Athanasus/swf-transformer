@@ -1,0 +1,5 @@
+Vitesse angulaire d'un 
+--- RECORDSEPARATOR ---
+solide
+--- RECORDSEPARATOR ---
+(vitesse linéaire V=0)
